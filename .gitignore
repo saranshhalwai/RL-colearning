@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# Checkpoints
+checkpoints/*
+!checkpoints/pokemon_team_battle_2v2_backstab_feb6.pt
